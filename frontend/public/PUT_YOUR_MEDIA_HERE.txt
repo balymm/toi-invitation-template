@@ -1,0 +1,7 @@
+Put your own media files in this folder:
+
+1. hero-1.jpg (and hero-2.jpg, hero-3.jpg, ...) - photos for the Hero slideshow.
+   Their paths must match the heroImages list in src/eventConfig.js.
+2. music.mp3 - optional background music. Only add music you have the right to use.
+
+Nothing personal is included in this template.

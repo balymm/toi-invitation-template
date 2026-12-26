@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: toi-invitation-backend
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install && npx prisma db push
+    startCommand: npm start
+    envVars:
+      # Neon Postgres connection string (free, no expiry): https://neon.tech
+      # Render free Postgres is deleted 30 days after creation, so do not use it.
+      - key: DATABASE_URL
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
+      - key: ADMIN_KEY
+        sync: false
